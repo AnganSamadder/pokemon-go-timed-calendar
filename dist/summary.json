@@ -1,21 +1,21 @@
 {
-  "calendar_entries": 115,
+  "calendar_entries": 114,
   "date_only_endpoints": 0,
   "duplicate_source_events": 0,
   "end_markers": 46,
-  "events_with_no_timed_endpoint": 1,
-  "generated_at": "2026-12-05T07:42:48.728915Z",
-  "omitted_end_endpoints": 1,
-  "omitted_start_endpoints": 1,
-  "source_events": 70,
+  "events_with_no_timed_endpoint": 0,
+  "generated_at": "2026-12-05T20:27:31.330216Z",
+  "omitted_end_endpoints": 0,
+  "omitted_start_endpoints": 0,
+  "source_events": 68,
   "source_url": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.min.json",
   "source_urls": {
     "documentation": "https://github.com/bigfoott/ScrapedDuck/wiki/Events",
     "events": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.min.json"
   },
   "start_markers": 46,
-  "timed_events": 23,
-  "unique_source_events": 70,
-  "unknown_endpoints": 2,
+  "timed_events": 22,
+  "unique_source_events": 68,
+  "unknown_endpoints": 0,
   "utc_endpoints": 34
 }
